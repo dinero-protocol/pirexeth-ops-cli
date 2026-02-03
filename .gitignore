@@ -3,3 +3,5 @@ node_modules/
 dist/
 signer-session.json
 *.json.bak
+validator-pubkeys.txt
+exit-messages.json

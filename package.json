@@ -7,10 +7,15 @@
     "build": "tsc",
     "harvest": "npx ts-node src/index.ts simulate",
     "harvest:simulate": "npx ts-node src/index.ts simulate",
-    "harvest:broadcast": "npx ts-node src/index.ts broadcast"
+    "harvest:broadcast": "npx ts-node src/index.ts broadcast",
+    "unstake": "npx ts-node src/unstake.ts",
+    "unstake:generate": "npx ts-node src/unstake.ts generate",
+    "unstake:bulk": "npx ts-node src/unstake.ts bulk",
+    "unstake:queue": "npx ts-node src/unstake.ts queue"
   },
   "dependencies": {
     "@cubist-labs/cubesigner-sdk": "^0.1.50",
+    "axios": "^1.6.0",
     "viem": "^2.21.0",
     "dotenv": "^16.4.5"
   },
